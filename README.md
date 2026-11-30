@@ -3,9 +3,9 @@
 **Name:** Olivia Sawaya
 **GU username:** osawaya
 
-My live page: https://osawaya.github.io/bmis235-html-3/
+My live page: https://osawaya.github.io/bmis235-html-4/
 
-Instructions: https://gu-27.github.io/html-module/html-3.html
+Instructions: https://gu-27.github.io/html-module/html-4.html#by-hand
 
 ## What's in this folder
 
